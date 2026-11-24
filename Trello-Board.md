@@ -1,0 +1,3 @@
+At the beginning of the project we decided to start using Trello board to track and divide our tasks and ensure that everyone is aware of their responsibilities and gets them done on time. Cicilia was the scrum master in the beginning but at one point she told us that she stopped adding tasks and for someone else to take over so I decided to do it myself but it was already near the end of the project so no one was paying attention to it anymore. Despite that it still helped us to keep track of the work we had done and the one we still needed to finish. 
+
+![Screenshot 2024-12-19 at 9.47.08.png](uploads/306269dc1f31fca5bda22e13d7adf493/Screenshot_2024-12-19_at_9.47.08.png){width="55%"}

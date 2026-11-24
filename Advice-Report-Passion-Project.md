@@ -1,0 +1,3 @@
+Link to [Advice Report](https://git.fhict.nl/I529446/portfolio-s3/-/raw/main/Advice_Report-pp.pdf)
+
+This advice report is relevant because it demonstrates the application of professional methods to set clear project goals, engage stakeholders effectively, and make decisions for optimising the platform. By incorporating applied research and user feedback, it ensures informed and strategic recommendations that align with the project objectives. It showcases the ability to plan and advise collaboratively and independently while addressing all critical factors required for project development.
